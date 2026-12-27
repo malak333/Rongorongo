@@ -30,6 +30,10 @@ Work from structure before meaning:
 | O-005 | Text D | Only two exact whole-element repeats among certain readings: 200.52x.s–600 (Da3) and 7–600 (Db4, Db6); the latter extends to 7–600–7 at sign level. | Line-internal | Medium | Depends on excluding doubtful readings. |
 | O-006 | Text D / Da1 | Da1 ends 522f–99 at Da1.18–19; the 99 is underlined (doubtful), and Barthel read 522. | Line-internal | Medium | SRC-003 compares Rb2; untestable without Text R. |
 | O-007 | Text D | 211 graphic elements under this parser vs 212 reported; the gap is Da7, printed with 15 elements but drawn with 16. | Not order-dependent | High | All 32 cited positions match. |
+| O-008 | Text D / Da3 | The four O-003 units are back to back (Da3.3–14, strict period of three); 415 of 630,630 orderings of the line's elements (0.066%) do this. | Line-internal | Medium | Exploratory, post hoc. Counting matches wherever they fall is a weaker result: 3.5% of orderings reach four. |
+| O-009 | Text D pattern, checked in 22 objects (SRC-004 coding) | The full Da3 template occurs only in Da3; the other 21 objects have none. | Line-internal | Medium | Exploratory. One dated, partly verified coding; J, W, Y, and Z unchecked. |
+| O-010 | Text D ligature, checked in 22 objects (SRC-004 coding) | Outside Text D, 200.52x occurs only at Hr5, Pr4, and Qr4: one shared passage, so one independent occurrence. | Not order-dependent | Medium | Exploratory. No 600 or 610 next to it. |
+| O-011 | Text D layout, checked in 22 objects (SRC-004 coding) | Four or more back-to-back "fixed, any, fixed" units occur only in Da3, Gv6 (200 _ 76), Sb2 (4 _ 81), and Ab6 (2 _ 2). | Line-internal | Low | Exploratory; not corrected for multiple tests. Similar form does not show similar content. |
 
 ## 4. Repeated Sequences
 
@@ -44,8 +48,8 @@ Unregistered leads (do not cite until registered):
 
 - **522-99.** `522f–99` closes line Da1 at Da1.18–19, matching SRC-003 §4.2.1. The `99` is underlined in the source (a doubtful reading): Barthel read the last element as 522, and the authors propose 99. The authors compare the line ending with `206s–522f–99` in Rb2 and note that `522–99` is attested in Text R. That comparison cannot be checked here until Text R is in the corpus index.
 - **Exact element repeats in Text D** (`cargo run -- analyze sequences`): `200.52x.s–600` (Da3.5–6, Da3.14–15) and `7–600` (Db4.12–13, Db6.7–8). Only exact matches count; uncertain, doubtful (underlined), ambiguous, and unparsed elements are excluded, and runs break at doubtful or possible-join boundaries. The authors also note `]380y–2V.3–730` and `1.380y–2V.3–730` in Da5 as identical, but the tool excludes that pair because its `2V.3` join and `380y` are underlined. The `7–600` lead is part of a parallel the authors discuss with Sb6 (SRC-003 §4.3); at sign level it extends to `7–600–7` in Db4 and Db6, matching the authors' note.
-- **Da3 structure.** SRC-003 §4.3 describes Da3 as repetitions of "bird-sign 600 (or 610) + changing glyph + 200.52x.appendage". `analyze find "600|610 * 200.52x.*"` returns exactly the four strings the authors list (Da3.3–5, 6–8, 9–11, 12–14), all with certain readings. The template is confirmed against the transcription, but its significance can't be judged from one tablet.
-- **The `200.52x` core** (`analyze sequences --level part`) occurs 5 times, always as a ligature and only in Da3; `2–200.52x` occurs twice. Inverted `52x` appears elsewhere only in Da4 (`52x.590.52x`); upright `200.52` occurs once in Db1. Whether the compound or its pattern recurs on other tablets is the obvious next test, and needs more of the corpus. The same section notes variations in Da4, duplications in Db3 (`383–383`, `1.63–1.63`, `2–2`) and Db4 (`50–50`, `700.244–700.244`, `240.8–240.8`), and repeated `445` at the end of Db5.
+- **Da3 structure.** SRC-003 §4.3 describes Da3 as repetitions of "bird-sign 600 (or 610) + changing glyph + 200.52x.appendage". `analyze find "600|610 * 200.52x.*"` returns exactly the four strings the authors list (Da3.3–5, 6–8, 9–11, 12–14), all with certain readings. The template is confirmed against the transcription, but its significance can't be judged from one tablet. O-008 to O-011 record the later corpus-wide check.
+- **The `200.52x` core** (`analyze sequences --level part`) occurs 5 times, always as a ligature and only in Da3; `2–200.52x` occurs twice. Inverted `52x` appears elsewhere only in Da4 (`52x.590.52x`); upright `200.52` occurs once in Db1. O-009 and O-010 record whether the pattern and the compound recur on other tablets. The same section notes variations in Da4, duplications in Db3 (`383–383`, `1.63–1.63`, `2–2`) and Db4 (`50–50`, `700.244–700.244`, `240.8–240.8`), and repeated `445` at the end of Db5.
 
 ## 5. Sign Frequency
 
@@ -62,7 +66,7 @@ Counts come from `cargo run -- analyze frequency` (add `--exact` to keep variant
 |---|---|---|---|---|---|
 | H-001 | Accurate palaeographic transcription must precede semantic decipherment attempts. | Validate every semantic reading against a named transcription source before promotion. | Adopted as governance rule. | High | Accepted |
 | H-002 | Reverse boustrophedon should be the default directionality assumption unless text-specific evidence says otherwise. | Require sequence observations to record reading-order assumption. | Active validation requirement. | Medium | Active |
-| H-003 | The Da3 template is a structured, list-like formula rather than an accident of one text. | Search other tablets for `600\|610 * 200.52x.*` and the 200.52x ligature. | Untestable: no other tablet's transcription is available under a usable license. | Low | Active |
+| H-003 | The Da3 template is a structured, list-like formula rather than an accident of one text. | Search other tablets for `600\|610 * 200.52x.*` and the 200.52x ligature. | Mixed (2026-12-27, private check of the SRC-004 coding): the template does not recur (O-009); the ligature recurs once independently (O-010); back-to-back layout in Da3 and three other lines (O-008, O-011) suggests deliberate structure. "List-like" is not established. | Low | Active |
 
 ## 7. Prior Proposal Tests
 
