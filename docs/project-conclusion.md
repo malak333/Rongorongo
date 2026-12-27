@@ -97,7 +97,34 @@ remaining work is not more code.
    It needs palaeographic expertise and should be checked against published
    readings.
 
-## 7. How to check this report
+## 7. Addendum, 2026-12-27: private check of H-003
+
+Following section 6, item 2, the Da3 template was tested on the public SRC-004
+coding of 22 objects. Only counts and line references were kept. All of this
+is exploratory: the coding is dated and only partly verified, and the tests
+were chosen after seeing Da3. Sections 3 to 5 describe the state at v1.0.0.
+
+- The full template occurs only in Da3 (O-009). The `200.52x` ligature
+  occurs once more, in the passage shared by H, P, and Q (O-010), so O-004
+  holds for Text D only.
+- The four Da3 units are back to back, which is rare among orderings of the
+  same elements (O-008). Gv6, Sb2, and Ab6 have the same layout with other
+  signs (O-011).
+- H-003 stays at Low confidence. The layout suggests deliberate structure;
+  that it is a list is not established, and no meaning follows.
+- Four sources were registered (SRC-008 to SRC-011). None changes C-001 or
+  supports a semantic reading.
+
+A wider search of the same coding for new structure found nothing about the
+script that was both statistically solid and unpublished. Two by-products are
+recorded as exploratory claims:
+
+- The coding is much finer on tablets A, H, P, and Q than elsewhere (C-005).
+  Do not compare suffixes or exact codes across that divide.
+- The form `600a` is concentrated on the recto of tablet P (C-006, Low). It
+  needs checking against photographs, and may already be published.
+
+## 8. How to check this report
 
 ```sh
 ./scripts/ci.sh

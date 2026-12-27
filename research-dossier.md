@@ -17,6 +17,10 @@ Phase one covers the canonical, best-attested Rongorongo objects with establishe
 | SRC-005: Omniglot Rongorongo overview | n.d. | expert-secondary-web | Orientation and public-facing summary | Not suitable for detailed corpus claims | Low |
 | SRC-006: Ferrara et al., The invention of writing on Rapa Nui (Scientific Reports, CC BY 4.0) | 2024 | peer-reviewed-open-access | Radiocarbon dates for the wood of Tablets A–D | Dates the wood, not the inscription (terminus post quem) | High |
 | SRC-007: Valério, Lastilla, Ravanelli, The Rongorongo Tablet C (Lingue e linguaggio) | 2022 | peer-reviewed-article | New transcription of Tablet C | Paywalled; not accessed; transcription cannot be imported | High |
+| SRC-008: Wieczorek, Aspects of Rongorongo Decipherment (JPS 134:3) | 2025 | peer-reviewed-article | Grades 80 sign-value propositions; ten rated high confidence | Abstract only; grades are the author's own | Medium |
+| SRC-009: Korovina, A Computational Evaluation of Syllabic Hypotheses (LT4HALA) | 2026 | workshop-paper-open-access | One-sign-one-syllable model found insufficient on Tablets A and B | Two tablets; homophones and logosyllabic models untested | Medium |
+| SRC-010: Valério, The Rongorongo 'Lunar Calendar' (OUP chapter) | 2024 | scholarly-chapter | Logo-phonetic model and proposed night names for Tablet C | Readings are hypotheses without an independent test | Mixed |
+| SRC-011: Horley, Lunar calendar in rongorongo texts (JSO 132) | 2011 | peer-reviewed-article | Structural analysis of the Tablet C calendar; argues for 30 nights | Read through a page summary; check before citing details | High |
 
 ## 3. Corpus Scope
 
@@ -66,6 +70,8 @@ Use this section for small, checkable claims extracted from sources or corpus ob
 | C-001 | Rongorongo remains undeciphered. | SRC-003; SRC-005 | peer-reviewed plus secondary overview | Agreement | Medium | This project must not claim fluent readings. Medium until additional high-reliability state-of-field sources are registered. |
 | C-002 | Accurate transcription is a prerequisite for decipherment attempts. | SRC-003 | peer-reviewed-open-access | Agreement within project method | High | This governs the Rust validation scope. |
 | C-004 | The wood of Text D dates to 1438–1462 cal AD (95.4%), or 1483–1520 after the felling-date correction; a terminus post quem, not a date for the inscription. | SRC-006 | peer-reviewed-open-access | Single sample | High | The authors' inference that writing predates European contact is not promoted here. |
+| C-005 | The SRC-004 coding is uneven: tablets A, H, P, and Q carry far more variant suffix letters than the other objects, so comparisons across that divide are confounded. | SRC-004 | digital-corpus-reference | No published statement found in a limited search | Medium | Exploratory. 29–35% of legible signs on A, H, P, Q; 8 of 24 on fragment F; 0–4% elsewhere. Partial revision is inferred, not confirmed. |
+| C-006 | In the SRC-004 coding, sign 600 has the form 600a far more often on tablet P, mainly its recto, than on H, Q, or A. | SRC-004 | digital-corpus-reference | Possible prior treatment (Davletshin 2017) not read | Low | Exploratory. P recto 19/25, verso 5/20; H 1/42; Q 2/25; A 1/55. Carver, tracer, and coder cannot be separated. No meaning is implied. |
 
 ## 9. Current Conclusions
 
@@ -74,5 +80,5 @@ Only promote conclusions here after they are traceable and have survived competi
 | Conclusion | Basis | Confidence | Open Risks |
 |---|---|---|---|
 | Production-ready v1 should validate research artifacts rather than claim decipherment. | Project scope plus C-001 and C-002 | High | A richer corpus may require revised validation rules. |
-| Text D's Da3 contains a repeated structural template, and the ligature 200.52x is specific to it within Text D. | O-003, O-004, S-004 | High | Significance cannot be judged without other tablets (H-003). |
-| No other tablet's transcription is currently available under redistributable terms, so corpus-wide tests are blocked. | Survey in `docs/project-conclusion.md` | High | Permission from SRC-007's authors or CEIPP would change this. |
+| Text D's Da3 contains a repeated structural template, and the ligature 200.52x is specific to it within Text D. | O-003, O-004, S-004 | High | An exploratory check of one public coding found no recurrence of the template (O-009) and a mixed result for H-003. |
+| No other tablet's transcription is currently available under redistributable terms, so verified, reproducible corpus-wide tests are blocked; only private exploratory checks are possible (O-009). | Survey in `docs/project-conclusion.md` | High | Permission from SRC-007's authors or CEIPP would change this. |

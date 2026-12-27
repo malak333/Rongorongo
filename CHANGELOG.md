@@ -7,7 +7,22 @@ not a packaged software artifact.
 
 ## Unreleased
 
-Nothing yet.
+Exploratory findings only. No semantic reading is proposed.
+
+### Added
+
+- Observations O-008 to O-011: a private check of the Da3 template against the
+  public SRC-004 coding of 22 objects. Counts and line references only.
+- Sources SRC-008 to SRC-011 (Wieczorek 2025, Korovina 2026, Valério 2024,
+  Horley 2011).
+- Claims C-005 (uneven coding detail in SRC-004) and C-006 (form 600a on
+  tablet P), both exploratory and not promoted.
+- An addendum to `docs/project-conclusion.md`.
+
+### Changed
+
+- H-003 now records a mixed test result instead of "cannot be tested". It
+  stays active at Low confidence.
 
 ## 2026-11-05 — v1.0.0 (phase one)
 
