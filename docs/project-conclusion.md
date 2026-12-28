@@ -124,6 +124,18 @@ recorded as exploratory claims:
 - The form `600a` is concentrated on the recto of tablet P (C-006, Low). It
   needs checking against photographs, and may already be published.
 
+A further check on 2026-12-28 added two more exploratory claims:
+
+- On Text D, the SRC-004 coding and the modern SRC-003 reading disagree on
+  about 6–10% of the signs both read confidently (C-007, Low). If other
+  tablets are coded with similar error, that alone could produce the
+  differences between the copies G and K. It could produce those between H
+  and Q only if all the error is SRC-004's. Do not merge two signs only
+  because they swap once between copies; repeated swaps were not tested.
+- Tablet P departs from the other two copies of the H/P/Q text more often
+  than H or Q does (C-008, Low). The lead is not reliably significant over
+  either, and the order of copying is unresolved.
+
 ## 8. How to check this report
 
 ```sh
