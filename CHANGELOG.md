@@ -17,6 +17,10 @@ Exploratory findings only. No semantic reading is proposed.
   Horley 2011).
 - Claims C-005 (uneven coding detail in SRC-004) and C-006 (form 600a on
   tablet P), both exploratory and not promoted.
+- Claims C-007 (coding error on Text D compared with differences between
+  parallel copies) and C-008 (tablet P departs from the other two
+  copies of the H/P/Q text more often than H or Q does), both exploratory, Low
+  confidence, and not promoted.
 - An addendum to `docs/project-conclusion.md`.
 
 ### Changed
